@@ -1,4 +1,4 @@
-#**Integrated Course Syllabus: DS2303-420 Machine Learning and DS2303-425 Financial Data Analytics**
+# Integrated Course Syllabus: DS2303-420 Machine Learning and DS2303-425 Financial Data Analytics
 
 Department: Data Science and Analytics (International Program)
 Faculty: Faculty of Science and Technology
